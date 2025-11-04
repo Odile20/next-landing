@@ -8,10 +8,13 @@ import Section6 from '../Src/components/Section6'
 import Section7 from '../Src/components/Section7'
 import Section8 from '../Src/components/Section8'
 import Footer from '../Src/components/Footer'
+import BouncingBall from '../Src/components/BouncingBall'
+
 export default function Home() {
   return (
     <div>
         <Navbar/>
+        <BouncingBall/>
         <Section1/>
         <Section2/>
         <Section3/>
